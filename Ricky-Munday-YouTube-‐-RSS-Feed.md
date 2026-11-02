@@ -1,8 +1,7 @@
 # YouTube Archive & Metadata Engine for Ricky L. Pinzon
 
 [![Website](https://img.shields.io/badge/website-rickylpinzon.us-blue.svg)](https://rickylpinzon.us)
-[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Copyright](https://img.shields.io/badge/Copyright-All%20Rights%20Reserved-red.svg)](https://rickylpinzon.us)
 [![CI/CD Status](https://github.com/RickyMunday/youtube-archive/actions/workflows/sync-channel.yml/badge.svg)](https://github.com/RickyMunday/youtube-archive/actions)
 [![IndexNow Status](https://img.shields.io/badge/IndexNow-Enabled-brightgreen.svg)](https://www.indexnow.org)
 
@@ -26,5 +25,7 @@ Official automated broadcast sync, thumbnail repository, XML sitemaps, and Schem
 
 ---
 
-## Licensing & Permissions
-This repository and its associated documentation, feeds, and metadata are dual-licensed under the **Creative Commons Attribution 4.0 International (CC BY 4.0)** license and the **MIT License**. See individual files or project configuration for details.
+## Copyright & Legal Notice
+© 2026 Power in Chamber Inc. & Ricky L. Pinzon (Ricky Munday). **All Rights Reserved.** 
+
+No part of this repository, including archived broadcasts, metadata feeds, transcripts, source code, or image assets, may be reproduced, distributed, or transmitted in any form or by any means without prior express written permission from the copyright holder.
